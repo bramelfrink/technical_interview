@@ -1,0 +1,5 @@
+data/orders_out.json
+INTERVIEWER_GUIDE.md
+__pycache__/
+*.pyc
+.python-version

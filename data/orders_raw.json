@@ -1,0 +1,43 @@
+[
+  {
+    "order_id": "ORD-1001",
+    "customer_id": "CUST-42",
+    "amount": 120.00,
+    "status": "confirmed"
+  },
+  {
+    "order_id": "ORD-1002",
+    "customer_id": "CUST-17",
+    "amount": 45.50,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-1003",
+    "customer_id": "CUST-88",
+    "amount": 299.99,
+    "status": "shipped"
+  },
+  {
+    "order_id": "ORD-1004",
+    "customer_id": "CUST-55",
+    "amount": -15.00,
+    "status": "confirmed"
+  },
+  {
+    "order_id": "ORD-1005",
+    "customer_id": "CUST-23",
+    "amount": 78.00,
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-1006",
+    "customer_id": "CUST-61",
+    "amount": 55.00,
+    "status": "refunded"
+  },
+  {
+    "customer_id": "CUST-99",
+    "amount": 33.00,
+    "status": "pending"
+  }
+]
